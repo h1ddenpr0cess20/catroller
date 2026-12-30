@@ -7,12 +7,12 @@
  * engine's library can be looked at too, by name (?m=rat,punk).
  */
 
-import { CHARACTERS } from 'madness-engine/characters';
+import { CHARACTERS } from 'madness-classics/characters';
 import * as GFX from 'madness-engine/gfx';
 import { createModel } from 'madness-engine/models/model';
-import { PROPS } from 'madness-engine/props';
+import { PROPS } from 'madness-classics/props';
 import { createRenderer } from 'madness-engine/stage';
-import { paintRoom } from 'madness-engine/textures/rooms/house';
+import { paintRoom } from 'madness-classics/textures/rooms/house';
 import { CAST } from './cast.js';
 
 const params = new URLSearchParams(location.search);

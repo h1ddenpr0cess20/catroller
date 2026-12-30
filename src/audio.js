@@ -1,13 +1,13 @@
-import { createAudio as createSound, NOTE } from 'madness-engine/audio';
-import { createScore, themeFor } from 'madness-engine/music/score';
+import { createAudio as createSound, NOTE } from 'madness-classics/audio';
+import { createScore, themeFor } from 'madness-classics/music/score';
 
 /**
  * Every sound, made on the spot with Web Audio — no samples — on the
- * engine's sound (`madness-engine/audio`). The rolling is a soft brushed
+ * engine's sound (`madness-classics/audio`). The rolling is a soft brushed
  * rumble, louder on bare boards than on carpet; the ball bumps softly (it's
  * wool); cats meow and hiss, mice squeak, flies buzz off; a mousetrap snaps,
  * the strand twangs when it's caught and plucks when it breaks. The music is
- * a score of its own (`madness-engine/music/score`).
+ * a score of its own (`madness-classics/music/score`).
  *
  * Nothing can play until the page has had a click or a key (browsers
  * insist), so `wake()` is called on the first one.

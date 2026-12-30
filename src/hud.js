@@ -1,4 +1,4 @@
-import { CAT_KINDS } from 'madness-engine/characters/cat';
+import { CAT_KINDS } from 'madness-classics/characters/cat';
 import { LEVELS } from './levels.js';
 
 /**

@@ -14,8 +14,8 @@
  */
 
 import { createStage as createScreen } from 'madness-engine/stage';
-import { paintRoom } from 'madness-engine/textures/rooms/house';
-import { paintSky } from 'madness-engine/textures/skies/night';
+import { paintRoom } from 'madness-classics/textures/rooms/house';
+import { paintSky } from 'madness-classics/textures/skies/night';
 import { createView } from 'madness-engine/views/close';
 
 /** How far back the camera sits at zoom 1, and its lens. */

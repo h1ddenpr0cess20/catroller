@@ -5,9 +5,9 @@
  *   node scripts/bake.js            every creature in the house, close-up and board detail
  *   node scripts/bake.js rat 1      one model of the engine's library at one detail
  */
-import { CHARACTERS } from 'madness-engine/characters';
+import { CHARACTERS } from 'madness-classics/characters';
 import { bake } from 'madness-engine/models/model';
-import { PROPS } from 'madness-engine/props';
+import { PROPS } from 'madness-classics/props';
 import { CAST } from '../src/models/cast.js';
 
 const [name, detail] = process.argv.slice(2);
