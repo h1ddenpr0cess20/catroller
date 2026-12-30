@@ -1,4 +1,4 @@
-import { BOARD_DETAIL } from 'madness-engine/characters/cat';
+import { BOARD_DETAIL } from 'madness-classics/characters/cat';
 import { createBall } from 'madness-engine/heroes/yarn/ball';
 import { toGround } from 'madness-engine/view';
 import { createEffects } from './effects.js';

@@ -1,4 +1,4 @@
-import { BOARD_DETAIL } from 'madness-engine/characters/cat';
+import { BOARD_DETAIL } from 'madness-classics/characters/cat';
 import { createBakeLibrary } from 'madness-engine/models/bake';
 import { CAST } from './cast.js';
 

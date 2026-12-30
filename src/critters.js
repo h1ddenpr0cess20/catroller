@@ -1,4 +1,4 @@
-import mouseDef from 'madness-engine/characters/mouse';
+import mouseDef from 'madness-classics/characters/mouse';
 import { createModel } from 'madness-engine/models/model';
 import { isBaked, ready } from './models/library.js';
 import { ball, cushion, geometry, joined, leaf, moved, tube } from './shapes.js';

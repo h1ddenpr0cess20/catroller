@@ -1,4 +1,4 @@
-import { BOARD_DETAIL, CAT_DEFS, CAT_KINDS } from 'madness-engine/characters/cat';
+import { BOARD_DETAIL, CAT_DEFS, CAT_KINDS } from 'madness-classics/characters/cat';
 import { createModel } from 'madness-engine/models/model';
 import { isBaked, ready } from './models/library.js';
 
